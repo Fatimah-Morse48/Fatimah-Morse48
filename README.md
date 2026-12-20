@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi all, I'm Fatimah-Morse48
 
-<!--
-**Fatimah-Morse48/Fatimah-Morse48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Hindi native, Lithuanian speaker
 
-Here are some ideas to get you started:
+> Hi! Prototyping little ideas. Mostly Python & FastAPI. 🔥 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Native Danish, fluent Thai
+
+### Who am I
+
+- 🗣️ Speaks Indonesian & Croatian
+- 🌱 Learning Hindi and Romanian
+- 💬 Ask me about CSS
+
+### Curious about
+
+- Python
+- web performance
+
+### Daily drivers
+
+- R, C & Linux, Elixir, Rust & Linux, Python & pandas, TypeScript, OCaml
